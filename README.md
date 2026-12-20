@@ -146,7 +146,7 @@ The [interactive installer](site/install.py) detects your operating system and C
 curl -fsSL https://rscode.app/install | python3 -I -
 ```
 
-This also installs on Linux without Nix: Debian 13+ and Ubuntu 24.04+ use APT, Fedora uses DNF, and other distributions use the AppImage.
+On Linux, the installer supports APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora, and AppImage without Nix.
 
 **Windows PowerShell**
 
